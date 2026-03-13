@@ -1,0 +1,6 @@
+--[[
+	WARNING: Heads up! This script has not been verified by ScriptBlox. Use at your own risk!
+]]
+for i, v in pairs(getconnections(game:GetService("ReplicatedStorage"):WaitForChild("Remotes"):WaitForChild("EnableAutoRaid").OnClientEvent)) do
+	v.Function()
+end
